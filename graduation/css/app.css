@@ -575,3 +575,6 @@ ol,ul{list-style:none}
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   .hero img{transform:none}
 }
+
+/* 링크로 된 단추는 글자색을 따라간다 */
+a.btn{color:inherit;text-decoration:none}

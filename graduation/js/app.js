@@ -9,7 +9,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const abs=p=>{try{return new URL(p,document.baseURI).href}catch(_){return p}};
 const cssUrl=p=>'url("'+abs(p)+'")';
 const root=document.documentElement;
-const CONFIG={crackUrl:''}; /* 크랙 주소가 정해지면 여기에 넣는다. 비어 있으면 버튼을 숨긴다 */
+const CONFIG={crackUrl:'https://crack.wrtn.ai/detail/6b2766d263d423e24a0ad6d0'}; /* 크랙 주소가 정해지면 여기에 넣는다. 비어 있으면 버튼을 숨긴다 */
 
 /* ── 네 사람 ── */
 const CH=[
