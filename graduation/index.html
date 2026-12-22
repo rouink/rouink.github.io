@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>졸업 서명은 내 원수들 손에</title>
+<meta name="description" content="짓밟은 건 악녀인데, 무릎 꿇고 서명받는 건 나다. 졸업 서명 네 칸을 쥔 네 사람.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="졸업 서명은 내 원수들 손에">
+<meta property="og:title" content="졸업 서명은 내 원수들 손에">
+<meta property="og:description" content="짓밟은 건 악녀인데, 무릎 꿇고 서명받는 건 나다.">
+<meta property="og:url" content="https://rouink.github.io/graduation/">
+<meta property="og:image" content="https://rouink.github.io/graduation/assets/og.jpg?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0C0E15">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="preload" as="image" href="img/envelope.webp">
+<link rel="stylesheet" href="css/app.css?v=5">
+</head>
+<body>
+<div id="amb" aria-hidden="true"><i></i><i></i></div>
+<div class="side l" aria-hidden="true"><span>Royal Academy · Office of Records</span></div>
+<div class="side r" aria-hidden="true"><span>Graduation Signature · No. 1032-0901</span></div>
+
+<div id="frame">
+
+  <!-- 입장 -->
+  <div id="gate" role="dialog" aria-label="입장">
+    <div class="dust" aria-hidden="true"></div>
+    <div class="gtop"><span class="lb">Royal Academy</span><span class="lb">No. 1032-0901</span></div>
+    <div class="scene">
+      <div class="pw"><img class="photo" src="img/envelope.webp" width="1216" height="832" alt="" fetchpriority="high"><img class="sealimg" src="img/seal.webp" alt="" style="left:42.023%;top:42.788%;width:14.145%;height:13.101%"></div>
+      <div class="letter" aria-hidden="true"><img src="img/title.webp" width="1400" height="1156" alt=""></div>
+      <button class="seal" id="seal" type="button" aria-label="봉랍을 길게 눌러 봉투 열기. 키보드는 Enter">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle id="sealring" cx="50" cy="50" r="48"/></svg>
+      </button>
+    </div>
+    <p class="gtx"><em>break the seal</em>봉랍을 <b>길게 눌러</b> 뜯는다</p>
+    <div class="gbtn"><button type="button" id="skip">바로 들어간다</button><button type="button" id="quiet">소리 없이 들어간다</button></div>
+  </div>
+
+  <div id="shell" inert>
+    <header id="mast">
+      <button id="back" class="tap" type="button" aria-label="뒤로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg></button>
+      <div class="mid"><span class="lb" id="kick">Office of Records</span><b id="place"></b></div>
+      <button id="mus" class="tap" type="button" aria-label="배경음 고르기" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V6l10-2v11.5"/><circle cx="6.6" cy="17.6" r="2.4"/><circle cx="16.6" cy="15.6" r="2.4"/></svg><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </header>
+
+    <main id="surface">
+
+      <!-- 신청서(메인) -->
+      <section class="scr" id="s-home" aria-label="졸업 서명 신청서">
+        <div class="hello">
+          <img src="img/title.webp" width="1400" height="1156" alt="졸업 서명은 내 원수들 손에">
+          <p>짓밟은 건 악녀인데,<br>무릎 꿇고 서명받는 건 나다.</p>
+        </div>
+        <p class="lede">졸업하려면 2월 평가 전까지 <b>네 칸 중 세 칸</b>에 서명을 받아야 한다. 칸을 쥔 사람은 모두 이 몸의 원래 주인에게 당한 남자들이다. 신청서는 오늘 반으로 찢겼다.</p>
+        <article class="doc" id="doc" aria-label="졸업 서명 신청서">
+          <div class="half top">
+            <div class="dhead"><span class="fno">학사 서식 제7호</span><span class="serial">No. <b>1032-0901</b></span></div>
+            <div class="crest"><i>RA</i><span class="lb">Royal Academy</span></div>
+            <h2 class="dt">졸업 서명 신청서</h2>
+            <p class="dsub">왕립 아카데미 학사처 · 학기당 한 장</p>
+            <table class="dtab">
+              <tr><th scope="row"><label for="applicant">신청인</label></th><td colspan="3"><input id="applicant" type="text" maxlength="10" placeholder="이름을 적는다" autocomplete="off" enterkeyhint="done"></td></tr>
+              <tr><th scope="row">학년</th><td>졸업반</td><th scope="row">접수일</th><td>9월 1일</td></tr>
+              <tr><th scope="row">필요 서명</th><td colspan="3">네 칸 중 세 칸 이상</td></tr>
+              <tr><th scope="row">마감</th><td colspan="3">2월 졸업 평가 전날</td></tr>
+              <tr><th scope="row">못 채우면</th><td colspan="3">가문 족보에서 삭제</td></tr>
+            </table>
+            <p class="oath">위와 같이 졸업 서명을 신청함.</p>
+            <p class="odate">제국력 1032년 9월 1일</p>
+            <div class="dsig">
+              <span class="lb">신청인 서명</span>
+              <canvas id="sig" aria-label="손가락이나 마우스로 서명하는 칸"></canvas>
+              <span class="ph" id="sigph">여기에 손가락으로 서명한다</span>
+              <span class="ln"></span>
+              <div class="act"><button type="button" id="sigclr">지우기</button><button type="button" class="go" id="siggo" disabled>서명하고 접수한다</button></div>
+              <div class="stamp" aria-hidden="true"><b>접수</b><small>1032 · 9 · 1</small></div>
+            </div>
+          </div>
+          <div class="half bot">
+            <div class="shead"><b>서명란</b><span>칸을 맡은 본인이 직접 서명함</span></div>
+            <div class="slots" id="cards"></div>
+            <ul class="notes"><li>신청서는 학기당 한 장만 내준다. 훼손된 신청서는 다시 내주지 않는다.</li><li>서명은 칸을 맡은 본인만 할 수 있다. 대리 서명은 무효로 한다.</li></ul>
+            <div class="office">왕립 아카데미 학사처장<img class="oseal" src="img/seal-office.webp" width="400" height="400" alt="" aria-hidden="true"></div>
+          </div>
+        </article>
+        <div class="slips" aria-label="별지">
+          <span class="sub">별지 · 학사처 인화소</span>
+          <button class="slip tap" type="button" data-go="keep"><span class="stub" id="mk1"><i></i></span><span class="stx"><span class="lb">별지 1</span><strong>포토카드</strong><small>만들러 가기</small></span></button>
+          <button class="slip tap" type="button" data-go="keep-booth"><span class="stub two" id="mk2"><i></i><i></i></span><span class="stx"><span class="lb">별지 2</span><strong>인생 두컷</strong><small>찍으러 가기</small></span></button>
+        </div>
+        <div class="foot"><span class="lb">PERURU</span><p lang="en">© 2026 PERURU. All rights reserved. Characters, images and text on this site may not be copied, redistributed or used for AI training without permission.</p></div>
+      </section>
+
+      <!-- 인물 -->
+      <section class="scr" id="s-person" hidden aria-label="인물 기록">
+        <div class="hero" id="hero">
+          <div class="hname"><span id="p-lb"></span><h1 id="p-name"></h1><em id="p-en"></em></div>
+        </div>
+        <div class="pbody">
+          <blockquote class="say" id="p-say"></blockquote>
+          <div class="kw" id="p-kw"></div>
+          <nav class="who" id="who" role="tablist" aria-label="사람 바꾸기"></nav>
+          <div class="seg" id="ptab" role="tablist" aria-label="기록 갈래"><button type="button" role="tab" data-t="0">기록</button><button type="button" role="tab" data-t="1">이야기</button><button type="button" role="tab" data-t="2">사진</button></div>
+          <div class="pane" id="pane" aria-live="polite"></div>
+          <div class="cta"><button class="btn red tap" type="button" id="p-ask"></button><a class="btn tap" id="crackBtn" href="#" target="_blank" rel="noopener" hidden>크랙에서 대화하기</a></div>
+        </div>
+        <div class="foot"><span class="lb">PERURU</span><p lang="en">© 2026 PERURU. All rights reserved. Characters, images and text on this site may not be copied, redistributed or used for AI training without permission.</p></div>
+      </section>
+
+
+      <!-- 인화소 -->
+      <section class="scr padded" id="s-keep" hidden aria-label="인화소">
+        <div class="ktabs" role="tablist" aria-label="인화소 고르기"><button type="button" role="tab" id="kt-card" aria-selected="true" aria-controls="pcard"><i>01</i>포토카드</button><button type="button" role="tab" id="kt-booth" aria-selected="false" aria-controls="booth"><i>02</i>인생 두컷</button></div>
+
+        <div class="kpanel" id="pcard" role="tabpanel" aria-labelledby="kt-card">
+          <div class="kstage" data-shape="card"><canvas id="coin-canvas" width="900" height="900" aria-label="포토카드 미리보기"></canvas></div>
+          <ol class="steps">
+            <li><span class="sn">01</span><div><span class="sk">사람과 사진</span><div class="whos" id="pc-who"></div><div class="kths" id="pc-thumbs"></div></div></li>
+            <li><span class="sn">02</span><div><span class="sk">모양</span><div class="chips" id="pc-shape"><button type="button" data-v="card">카드</button><button type="button" data-v="can">캔뱃지</button><button type="button" data-v="form">신청서</button></div></div></li>
+            <li><span class="sn">03</span><div><span class="sk">마감</span><div class="chips" id="pc-finish"><button type="button" data-v="paper">종이</button><button type="button" data-v="him">그의 색</button><button type="button" data-v="ink">먹색</button></div></div></li>
+            <li><span class="sn">04</span><div><label class="sk" for="coin-name-input">받는 사람</label><input type="text" id="coin-name-input" maxlength="10" placeholder="비우면 신청서에 쓴 이름" autocomplete="off" enterkeyhint="done"></div></li>
+          </ol>
+          <input type="file" id="coin-avatar-upload" accept="image/*" hidden>
+          <div class="kbtns"><button class="btn red tap" id="btn-download" type="button">카드 저장하기</button></div>
+        </div>
+
+        <div class="kpanel" id="booth" role="tabpanel" aria-labelledby="kt-booth" hidden>
+          <div class="kstage booth"><span class="lb r" id="booth-sel">CUT 01</span><canvas id="booth-canvas" width="1200" height="2312" aria-label="인생 두컷 미리보기"></canvas></div>
+          <p id="booth-step" class="kstep" aria-live="polite"></p>
+          <ol class="steps">
+            <li><span class="sn">01</span><div><span class="sk">내 사진</span><div class="kbtns in"><button class="btn tap" id="booth-upload-btn" type="button">1번 컷에 내 사진 올리기</button><button class="btn tap" id="booth-reset" type="button">다시</button></div></div></li>
+            <li><span class="sn">02</span><div><span class="sk">그의 컷</span><div class="whos" id="bt-who"></div><div class="chips solo" style="margin-top:calc(var(--u)*1.8)"><button type="button" id="bt-him">같은 사람, 다른 컷</button></div></div></li>
+            <li><span class="sn">03</span><div><span class="sk">꾸밈 · 테 · 배경</span><div class="chips" id="bt-style"><button type="button" data-v="form">신청서</button><button type="button" data-v="plain">없음</button></div><div class="chips" id="bt-frame"><button type="button" data-v="paper">종이</button><button type="button" data-v="him">그의 색</button><button type="button" data-v="ink">먹색</button></div><div class="chips" id="bt-bg"><button type="button" data-v="paper">종이</button><button type="button" data-v="sky">창가빛</button><button type="button" data-v="night">밤</button></div></div></li>
+            <li><span class="sn">04</span><div><label class="sk" for="booth-zoom">내 자리 · 크기</label><div class="chips" id="bt-side"><button type="button" data-v="left">왼쪽</button><button type="button" data-v="right">오른쪽</button></div><input type="range" id="booth-zoom" min="50" max="200" value="100"><div class="chips solo" style="margin-top:calc(var(--u)*3)"><button type="button" id="booth-move" aria-pressed="false">사진 옮기기 · 꺼짐</button></div></div></li>
+          </ol>
+          <input type="file" id="booth-upload" accept="image/*" hidden>
+          <div class="kbtns"><button class="btn red tap" id="booth-download" type="button" disabled>두 컷 저장하기</button></div>
+        </div>
+        <div class="foot"><span class="lb">PERURU</span><p lang="en">© 2026 PERURU. All rights reserved. Characters, images and text on this site may not be copied, redistributed or used for AI training without permission.</p></div>
+      </section>
+    </main>
+
+    <div id="veil"></div>
+    <div id="sheet" role="listbox" aria-label="곡 고르기" inert>
+      <div class="shd"><span>배경음</span><button type="button" id="play">켜기</button></div>
+      <button type="button" role="option" data-i="0"><i>1</i><b>촛불 켠 서고의 피아노</b><em>NOW</em></button>
+      <button type="button" role="option" data-i="1"><i>2</i><b>빈 칸의 서명</b><em>NOW</em></button>
+      <button type="button" role="option" data-i="2"><i>3</i><b>햇살 교정 왈츠</b><em>NOW</em></button>
+    </div>
+  </div>
+
+  <!-- 사진 크게 보기 -->
+  <div id="viewer" role="dialog" aria-modal="true" aria-label="사진 크게 보기" inert>
+    <div class="bd"></div>
+    <header><b id="vt"></b><span id="vn"></span><button type="button" id="vx" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <div id="vstage"><img id="vimg" alt="" draggable="false"></div>
+    <nav><button type="button" class="tap" id="vprev" aria-label="앞 사진"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg></button><button type="button" class="tap" id="vnext" aria-label="다음 사진"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg></button></nav>
+  </div>
+
+  <!-- 거절 통보 -->
+  <div id="pop" role="alertdialog" aria-modal="true" aria-labelledby="pop-t" inert>
+    <div class="bd"></div>
+    <div class="fr"><div class="ph" id="pop-ph"></div><span class="rjs" aria-hidden="true">거절</span><span class="lb" id="pop-lb"></span><h3 id="pop-t"></h3><p id="pop-p"></p><div class="bt"><button type="button" id="pop-go">그의 기록 보기</button><button type="button" class="dark" id="pop-x">닫기</button></div></div>
+  </div>
+
+  <div id="toast" role="status"></div>
+</div>
+
+<script src="js/app.js?v=5"></script>
+<script src="js/keep.js?v=5"></script>
+</body>
+</html>
