@@ -1,0 +1,54 @@
+/* 크랙 본부 — 밝은 톤, 휴대폰 우선. 캐챗은 산호빛, 스챗은 파랑으로 어디서나 구분된다. */
+:root{--bg:#fffaf4;--card:#fff;--ink:#23202b;--mut:#6d6675;--line:#eaded2;--soft:#f6ede3;--c:#d0305a;--cbg:#fde4ea;--s:#2f5bd0;--sbg:#e2eaff;
+--good:#0b7a55;--goodbg:#dff5ec;--warn:#8a5200;--warnbg:#fff0d2;--bad:#b3261e;--badbg:#fde7e4;--hi:#ffd84d;
+--disp:"Do Hyeon","IBM Plex Sans KR",system-ui,sans-serif;--body:"IBM Plex Sans KR",system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.25;margin:0;text-wrap:balance}h1{font-size:24px}h2{font-size:22px}h3{font-size:18px}p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.sm{font-size:14px}.xs{font-size:12.5px}.mut{color:var(--mut)}.red{color:var(--bad)}.grow{flex:1;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row.nw{flex-wrap:nowrap}.sp{justify-content:space-between}
+.stack{display:grid;gap:12px}.stack>*{min-width:0}
+[hidden]{display:none!important}
+
+.btn{min-height:46px;padding:8px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:500;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;text-align:center}
+.btn.pri{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:700}
+.btn.acc{background:var(--ac,var(--ink));color:#fff;border-color:var(--ac,var(--ink));font-weight:700}
+.btn.sm{min-height:38px;padding:6px 12px;font-size:14px;border-radius:10px}
+.btn.wide{width:100%}.btn.quiet{border-color:transparent;background:none;color:var(--mut)}.btn.danger{color:var(--bad);border-color:#f0c4bf}
+.btn:disabled{opacity:.5;cursor:default}
+
+.badge{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 9px;white-space:nowrap;line-height:1.5}
+.badge.c{background:var(--cbg);color:var(--c)}.badge.s{background:var(--sbg);color:var(--s)}
+.badge.lock{background:var(--ink);color:#fff}.badge.open{background:var(--goodbg);color:var(--good)}.badge.ask{background:var(--warnbg);color:var(--warn)}
+[data-kind=c]{--ac:var(--c);--acbg:var(--cbg)}[data-kind=s]{--ac:var(--s);--acbg:var(--sbg)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:10px}.card>*{min-width:0}
+.note{border-radius:12px;padding:12px 14px;background:var(--warnbg);color:var(--warn);font-size:15px}.note.calm{background:var(--soft);color:var(--ink)}.note.bad{background:var(--badbg);color:var(--bad)}.note.good{background:var(--goodbg);color:var(--good)}
+.note b{font-weight:700}
+
+/* 단계 선로: 여섯 칸. 지나온 칸은 채워지고 지금 칸은 굵다 */
+.track{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;list-style:none;margin:0;padding:0}
+.track li{font-size:12.5px;text-align:center;padding:5px 0 4px;border-radius:7px;background:var(--soft);color:var(--mut);line-height:1.2}
+.track li.done{background:var(--acbg);color:var(--ac)}
+.track li.now{background:var(--ac);color:#fff;font-weight:700}
+
+.f{display:grid;gap:5px}.f>span,.f>label,.f>.row>label{font-size:14px;font-weight:700}
+input[type=text],input[type=url],input[type=date],input[type=number],input:not([type]),select,textarea{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+textarea{resize:vertical;line-height:1.55;display:block}
+.cnt{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}.cnt.over{color:var(--bad);font-weight:700}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px}
+.seg button{border:0;background:none;border-radius:10px;min-height:40px;padding:6px 8px;color:var(--mut)}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff;font-weight:700}
+.seg button[aria-pressed=true][data-v=c]{background:var(--c)}.seg button[aria-pressed=true][data-v=s]{background:var(--s)}
+
+dialog{border:0;border-radius:18px 18px 0 0;padding:0;width:100%;max-width:640px;margin:auto auto 0;max-height:88dvh;background:var(--bg);color:var(--ink);box-shadow:0 -8px 40px #0004}
+dialog::backdrop{background:#23202b66}
+@media (min-width:700px){dialog{border-radius:18px;margin:auto}}
+.sheet{padding:18px 16px calc(18px + env(safe-area-inset-bottom));display:grid;gap:12px}
+.sheet>*{min-width:0}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:12px;padding:10px 16px;font-size:15px;z-index:99;max-width:calc(100% - 32px);box-shadow:0 6px 20px #0004}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}th{font-size:12.5px;color:var(--mut);font-weight:500}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
